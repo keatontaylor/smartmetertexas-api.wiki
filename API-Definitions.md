@@ -43,6 +43,15 @@ POST `https://www.smartmetertexas.com/api/ondemandread` json data
    }
 }
 ```
+### error 2050
+```
+{
+   "data":{
+      "errorCode":"2050",
+      "errorMessage":"SMT Internal error. Please try later or contact SMT Helpdesk."
+   }
+}
+```
 ## Check results
 POST `https://www.smartmetertexas.com/api/usage/latestodrread` json data 
 ```
